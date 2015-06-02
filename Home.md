@@ -3,7 +3,7 @@ Welcome to the School wiki!
 
 [a puissance b] x^(b)
 
-[a indice y] a_(b)
+[a indice b] a_(b)
 
 [multiplier] <0x09>
 
